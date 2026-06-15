@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Простые ссылки</title>
+    <!-- Минимальный сброс стилей для чистоты, но без дизайна -->
+    <style>
+        /* Обнуляем только самые базовые отступы, чтобы ссылки были просто списком */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: white;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            padding: 2rem 1rem;
+        }
+        /* Только простая центровка и читаемый размер, без декораций */
+        .links-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: transparent;
+        }
+        /* Обычные ссылки, никакого сложного дизайна — просто стандартное подчёркивание и синий цвет */
+        a {
+            color: #0645ad;         /* классический синий ссылки */
+            text-decoration: underline;
+            font-size: 1.25rem;
+            display: inline-block;   /* чтобы отступы работали как у блочных, но оставались ссылками */
+            margin-bottom: 0.75rem;
+        }
+        a:visited {
+            color: #4b1581;          /* стандартный фиолетовый для посещённых */
+        }
+        a:hover {
+            text-decoration: underline;
+            color: #0b3b6e;
+        }
+        /* Список без маркеров и отступов — максимально просто */
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        /* Заголовок — просто текст, никаких украшений */
+        .page-title {
+            font-size: 1.8rem;
+            font-weight: normal;
+            margin-bottom: 1.5rem;
+            border: none;
+            color: black;
+        }
+        hr {
+            margin: 1rem 0;
+            border: 0;
+            border-top: 1px solid #e0e0e0;
+        }
+        /* Текст дополнительный — минималистично */
+        .note {
+            margin-top: 1.5rem;
+            font-size: 0.85rem;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+<div class="links-container">
+    <!-- Простой заголовок без логотипов, просто смысл -->
+    <div class="page-title">Полезные ссылки</div>
+
+    <!-- Обычный список кликабельных ссылок -->
+    <ul>
+        <li><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">X (ранее Twitter)</a></li>
+        <li><a href="https://www.reddit.com" target="_blank" rel="noopener noreferrer">Reddit</a></li>
+    </ul>
+
+    <!-- Небольшой разделитель и пояснение (опционально, не мешает простоте) -->
+    <hr>
+    <div class="note">
+        ⚡ Обычные кликабельные ссылки. Открываются в новой вкладке.
+    </div>
+</div>
+</body>
+</html>
